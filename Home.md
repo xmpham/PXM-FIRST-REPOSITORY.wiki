@@ -18,8 +18,7 @@ It automatically put in main store
 
 ![upload file neurohub](https://user-images.githubusercontent.com/115739667/197616905-62710948-136d-4d80-87ba-be0626fb218f.jpg)
 
-![upload file neurohub](
-
+![image](https://user-images.githubusercontent.com/115739667/197620765-328ade5b-ad55-4c5b-a41d-1996cb02f611.png)
 
 
 No differentiation // input and output files when clicking on the files
