@@ -31,4 +31,4 @@ Output files (nii format)
 CBRAIN USER GUIDE ONLY AVAILABLE THROUGH PDF
 
 The gitbhub cbrain is not linked on the website  (like Neuro Hub is --. https://github.com/neurohub/neurohub_documentation/wiki
-![upload file neurohub](https://user-images.githubusercontent.com/115739667/197616500-b03c4cf2-cc7f-4b22-8a8a-0021e80349f9.jpg)
+
