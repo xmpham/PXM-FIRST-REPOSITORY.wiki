@@ -24,12 +24,13 @@ Input files ( only if you know the input format  mnc)
 ![image](https://user-images.githubusercontent.com/115739667/197621495-50833f2c-f182-450a-b4fc-6264ef5874fd.png)
 
 Output files (nii format)
+
 ![image](https://user-images.githubusercontent.com/115739667/197621763-9ba7c0c6-eb0b-48ca-b384-1bbd542bb8b3.png)
 
- 
-
-
 CBRAIN USER GUIDE ONLY AVAILABLE THROUGH PDF
+
+![image](https://user-images.githubusercontent.com/115739667/197621911-a0ed1229-b3b1-47ea-b2dc-39c12b79cabc.png)
+
 
 The gitbhub cbrain is not linked on the website  (like Neuro Hub is --. https://github.com/neurohub/neurohub_documentation/wiki
 
