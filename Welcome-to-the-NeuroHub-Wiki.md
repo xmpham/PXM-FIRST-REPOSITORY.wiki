@@ -1,1 +1,1 @@
-Welcome to the NeuroHub Wiki
+[Welcome to the NeuroHub Wiki]
