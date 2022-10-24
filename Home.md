@@ -24,6 +24,7 @@ Input files ( only if you know the input format  mnc)
 ![image](https://user-images.githubusercontent.com/115739667/197621495-50833f2c-f182-450a-b4fc-6264ef5874fd.png)
 
 Output files (nii format)
+![image](https://user-images.githubusercontent.com/115739667/197621763-9ba7c0c6-eb0b-48ca-b384-1bbd542bb8b3.png)
 
  
 
