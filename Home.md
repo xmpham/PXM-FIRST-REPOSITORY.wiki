@@ -19,13 +19,9 @@ It automatically put in main store
 ![upload file neurohub](https://user-images.githubusercontent.com/115739667/197616905-62710948-136d-4d80-87ba-be0626fb218f.jpg)
 
 No differentiation // input and output files when clicking on the files
-Input files ( only if you know the input format  mnc)![image](https://user-images.githubusercontent.com/115739667/197621077-21926213-3532-46be-a3d3-e805c3406fd3.png)
+Input files ( only if you know the input format  mnc)!
 
-
-
-No differentiation // input and output files when clicking on the files
-Input files ( only if you know the input format  mnc)
- 
+![image](https://user-images.githubusercontent.com/115739667/197621495-50833f2c-f182-450a-b4fc-6264ef5874fd.png)
 
 Output files (nii format)
 
