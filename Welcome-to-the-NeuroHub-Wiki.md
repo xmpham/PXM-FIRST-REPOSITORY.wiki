@@ -4,6 +4,8 @@ The aim of this incomplete documentation is to provide a step by step instructio
 
 **1.** [Getting started](https://github.com/xmpham/PXM-FIRST-REPOSITORY/wiki/Welcome-to-the-NeuroHub-Wiki/_edit)
 
-     1.[Get a NeuroHub account](https://github.com/neurohub/neurohub_documentation/wiki/1.1.Get-a-NeuroHub-account)
+1. [Get a NeuroHub account](https://github.com/neurohub/neurohub_documentation/wiki/1.1.Get-a-NeuroHub-account)
+1. [Obtain UKBiobank access](https://github.com/neurohub/neurohub_documentation/wiki/1.2.UKBiobank-Access-Request)
+1. [test](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links)
 
-     2.[Obtain UKBiobank access](https://github.com/neurohub/neurohub_documentation/wiki/1.2.UKBiobank-Access-Request)
+**2.** [Using NeuroHub](https://github.com/neurohub/neurohub_documentation/wiki/2.0.Using-NeuroHub)
