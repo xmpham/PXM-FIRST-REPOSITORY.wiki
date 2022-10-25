@@ -12,7 +12,6 @@ You will learn how to:
 -Click on "portal" in the upper right corner
 
 ![EA5DDAA9-64D4-4CE2-AA5D-21379EFF243F](https://user-images.githubusercontent.com/115739667/197889535-7eb3b664-c592-4a55-8b20-0d6bb124c48f.jpeg)
-
  
 -Log in
 
