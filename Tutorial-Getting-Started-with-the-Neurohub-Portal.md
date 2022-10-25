@@ -11,7 +11,7 @@ You will learn how to:
   ### First: [Sign up ](https://github.com/neurohub/neurohub_documentation/wiki/1.1.Get-a-NeuroHub-account)for a NeuroHub Portal account:
 -Click on "portal" in the upper right corner
 
-<img width="1440" alt="Portal screen shot" src="https://user-images.githubusercontent.com/115739667/197884435-f5c2327e-22ec-4b58-b39e-931f4e32eaf0.png">
+![EA5DDAA9-64D4-4CE2-AA5D-21379EFF243F](https://user-images.githubusercontent.com/115739667/197889535-7eb3b664-c592-4a55-8b20-0d6bb124c48f.jpeg)
 
  
 -Log in
