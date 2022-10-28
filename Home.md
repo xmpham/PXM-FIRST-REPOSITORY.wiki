@@ -34,3 +34,5 @@ CBRAIN USER GUIDE ONLY AVAILABLE THROUGH PDF
 
 The gitbhub cbrain is not linked on the website  (like Neuro Hub is --. https://github.com/neurohub/neurohub_documentation/wiki
 
+   - # [Transferring large datasets in and out of CBRAIN](https://portal.cbrain.mcgill.ca//doc/manual/uploading.html)
+
